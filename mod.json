@@ -11,5 +11,26 @@
   "developer": "Areskai2026",
   "description": "Cataclysmic: A Very Big Mod!!!",
   "dependencies": {
-    "geode.argon": {
-      "version": ">=v1.0.0"
+    "dankmeme.argon": {
+      "version": ">=v1.0.0",
+      "required": true
+    },
+    "dankmeme.globed2": {
+      "version": ">=v2.3.1",
+      "required": true
+    }
+  },
+  "links": {
+    "source": "https://github.com/SeizeCrafts/Cataclysmic",
+    "homepage": "https://seizecrafts.github.io/Cataclysmic",
+    "community": "https://discord.gg/G29dw2jAT"
+  },
+  "tags": [
+    "Utility",
+    "Online",
+    "Universal",
+    "Interface",
+    "Enhancement",
+    "Cheat"
+  ]
+}
