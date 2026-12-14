@@ -7,7 +7,7 @@ using namespace geode;
 // Sets Version Value To _ Permanently.
 const int versionMajor = 1;
 const int versionMinor = 0;
-const int versionPatch = 0;
+const int versionPatch = 0-alpha.1;
 
 // Says The Mod Isnt Initialized Yet.
 bool isInitialized = false;
@@ -29,7 +29,7 @@ log::info("Android UI Button Status: Not Implemented");
 
   // Warns About Desktop Being Experimental.
 log::warn("DESKTOP IS EXPERIMENTAL!!! MESSAGE: Be Careful On Desktop, Some Features May Trigger Errors!");
-}
+
 
 // If The Mod Is Initialized: Logs!
 if (isInitialized == true) {
@@ -37,6 +37,7 @@ log::info("Cataclysmic Initialization Status: Success!");
 }
   else {
     log::error("Cataclysmic Initialization Status: FAILED!");
+}
 }
 
 // Sets Starting Player Level
