@@ -19,8 +19,11 @@ $on_mod(Loaded) {
 log::info("iOS UI Button Status: Not Implemented");
   log::info("Desktop Keybinds Status: Not Implemented");
 log::info("Android UI Button Status: Not Implemented");
-  log::info("Cataclysmic Initialization Status: Complete!");
-  bool isInitialized = true;
+  isInitialized = true;
   
 log::warn("DESKTOP IS EXPERIMENTAL!!! MESSAGE: Be Careful On Desktop, Some Features May Trigger Errors!");
 }
+
+if (isInitialized == true) {
+log::info("Cataclysmic Initialization Status: Success!")
+  };
