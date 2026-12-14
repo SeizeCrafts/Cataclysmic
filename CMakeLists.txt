@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.21)
-project(Cataclysmic)
+project(Cataclysm)
 set(CMAKE_CXX_STANDARD 23)
-find_package(Geode REQUIRED)
-add_library(
+add_library(${PROJECT_NAME} SHARED ${SOURCES})
+if (NOT $ENV{GEODE_SDK})
+message(FATAL_ERROR "Unable To Find Geode SDK!")
+endif()
