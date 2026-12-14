@@ -6,6 +6,8 @@ const int versionMajor = 1;
 const int versionMinor = 0;
 const int versionPatch = 0;
 
+bool isInitalized = false;
+
 void printStartupLogs() {
 log::info("Cataclysmic Has Loaded!");
 log::info("Cataclysmic Version: v{}.{}.{}", versionMajor, versionMinor, versionPatch);
