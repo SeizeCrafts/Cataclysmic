@@ -38,7 +38,7 @@ log::info("Cataclysmic Initialization Status: Success!");
   else {
     log::error("Cataclysmic Initialization Status: FAILED!");
 }
-}
+
 
 // Sets Starting Player Level
 int playerLevel = 1;
@@ -55,5 +55,5 @@ log::info("Player Stats: Intermediate");
 else {
 log::info("Player Stats: Advanced");
 }
-
+}
 
