@@ -44,12 +44,12 @@ log::info("Cataclysmic Initialization Status: Success!");
 int playerLevel = 1;
 
 // If You're Om Level 1: Activates Logs!
-else if (playerLevel == 1) {
+ if (playerLevel == 1) {
 log::info("Player Stats: Beginner");
 }
 
 // If You're On Level 2: Logs!
-if (playerLevel == 2) {
+else if (playerLevel == 2) {
 log::info("Player Stats: Intermediate");
 }
 else {
