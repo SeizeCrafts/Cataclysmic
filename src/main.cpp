@@ -10,7 +10,7 @@ const int versionMinor = 0;
 const int versionPatch = 0;
 
 // Says The Mod Isnt Initialized Yet.
-bool isInitalized = false;
+bool isInitialized = false;
 
 // Prints Startup Logs
 void printStartupLogs() {
@@ -39,8 +39,8 @@ log::info("Cataclysmic Initialization Status: Success!");
     log::error("Cataclysmic Initialization Status: FAILED!");
 }
 
-// Makes The Player Start At Level 1.
-playerLevel = 1;
+// Sets Starting Player Level
+int playerLevel = 1;
 
 // If You're Om Level 1: Activates Logs!
 else if (playerLevel == 1) {
@@ -54,3 +54,5 @@ log::info("Player Stats: Intermediate");
 else {
 log::info("Player Stats: Advanced");
 }
+
+
