@@ -7,7 +7,7 @@ using namespace geode;
 // Sets Version Value To _ Permanently.
 const int versionMajor = 1;
 const int versionMinor = 0;
-const int versionPatch = 0-alpha.1;
+const int versionPatch = 0;
 
 // Says The Mod Isnt Initialized Yet.
 bool isInitialized = false;
