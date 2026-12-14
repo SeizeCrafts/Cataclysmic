@@ -2,9 +2,13 @@
 
 using namespace geode;
 
+const int versionMajor = 1;
+const int versionMinor = 0;
+const int versionPatch = 0;
+
 void printStartupLogs() {
 log::info("Cataclysmic Has Loaded!");
-log::info("Cataclysmic Version: v{}", version);
+log::info("Cataclysmic Version: v{}.{}.{}", versionMajor, versionMinor, versionPatch);
 log::info("Cataclysmic Initialization Status: In Progress");
 }
 
@@ -17,7 +21,3 @@ log::info("Android UI Button Status: Not Implemented");
   
 log::warn("DESKTOP IS EXPERIMENTAL!!! MESSAGE: Be Careful On Desktop, Some Features May Trigger Errors!");
 }
-
-const int versionMajor = 1;
-const int versionMinor = 0;
-const int versionPatch = 0;
