@@ -1,1 +1,19 @@
+#include <Geode/Geode.hpp>
 
+using namespace geode;
+
+void printStartupLogs() {
+log::info("Cataclysmic Has Loaded!");
+log::info("Cataclysmic Version: v1.0.0");
+log::info("Cataclysmic Initialization Status: In Progress");
+}
+
+$on_mod(Loaded) {
+  printStartupLogs();
+log::info("iOS UI Button Status: Not Implemented");
+  log::info("Desktop Keybinds Status: Not Implemented");
+log::info("Android UI Button Status: Not Implemented");
+  log::info("Cataclysmic Initialization Status: Complete!");
+  
+log::warn("DESKTOP IS EXPERIMENTAL!!! MESSAGE: Be Careful On Desktop, Some Features May Trigger Errors!");
+}
