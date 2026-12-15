@@ -5,7 +5,7 @@ file(GLOB_RECURSE SOURCES src/*.cpp)
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
 if (NOT $ENV{GEODE_SDK})
 message(FATAL_ERROR "Unable To Find Geode SDK!")
-endif(
+endif()
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 setup_geode_mod(${PROJECT_NAME})
 CMAKE_CXX_STANDARD_REQUIRED ON
