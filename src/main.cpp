@@ -26,5 +26,5 @@ else {
 log::error("Cataclysm Initialization Status: Failed!");
 }
   log::info("!Cataclysm!");
-    log::info("!Cataclysm {}!", cataclysmVersion)
+    log::info("!Cataclysm {}!", cataclysmVersion);
     }
