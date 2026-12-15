@@ -1,5 +1,7 @@
 // You need this for every geode mod in src/main.cpp
 #include <Geode/Geode.hpp>
+// Includes Cataclysm.hpp
+#include <Cataclysm.hpp>
 
 // Shortcut: name::____ instead of geode::name::_____
 using namespace geode;
