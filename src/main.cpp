@@ -12,7 +12,7 @@ log::info("!$EXTREME DEMONS$!");
 }
 
 $on_mod(Loaded) {
-  isInitialized = true;
+  printStartupLogs();
 if (isInitialized == true) {
 log::info("Cataclysm Initialization Status: Success!");
   }
