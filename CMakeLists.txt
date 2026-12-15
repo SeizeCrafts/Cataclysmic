@@ -8,3 +8,5 @@ message(FATAL_ERROR "Unable To Find Geode SDK!")
 endif(
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 setup_geode_mod(${PROJECT_NAME})
+CMAKE_CXX_STANDARD_REQUIRED ON
+CMAKE_CXX_VISIBILITY_PRESET hidden
