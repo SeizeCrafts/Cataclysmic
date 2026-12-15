@@ -3,15 +3,16 @@
 
 using namespace geode;
 
-const std::string cataclysmVersion = "v1.0.0-alpha.1"
-
-void printStartupLogs {
+const std::string cataclysmVersion = "v1.0.0-alpha.1";
+bool isInitialized = false;
+void printStartupLogs() {
 log::info("Cataclysm Initialization Status: Loading");
 log::info("!Cataclysm Story!");
 log::info("!$EXTREME DEMONS$!");
 }
 
 $on_mod(Loaded) {
+  isInitialized = true;
 if (isInitialized == true) {
 log::info("Cataclysm Initialization Status: Success!");
   }
